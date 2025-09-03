@@ -1,0 +1,10 @@
+package com.example.miniproject.userservice.dto;
+import lombok.Data;
+@Data
+public class UserResponseDto {
+    private Long id;
+    private String name;
+    private String email;
+    private UserProfileDto userProfile;
+}
+
